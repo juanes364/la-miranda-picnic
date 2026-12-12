@@ -14,28 +14,30 @@ const INFO = {
 
 export default function Footer() {
   return (
-    <footer className="bg-stone-900 text-stone-300">
-      <div className="max-w-6xl mx-auto px-4 py-10 grid gap-8 md:grid-cols-3">
+    <footer className="border-t-4 border-dorado bg-cafe text-arena">
+      <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 md:grid-cols-3">
         <div>
-          <h3 className="text-lg font-semibold text-white">La Miranda Picnic</h3>
+          <h3 className="font-display text-xl font-bold text-dorado">
+            La Miranda Picnic
+          </h3>
           <p className="mt-2 text-sm">
-            Disfruta de la comida y la vista desde nuestro mirador.
+            Bocado a bocado, sorbo a sorbo: un lugar con encanto natural.
           </p>
         </div>
 
         <div>
-          <h4 className="font-semibold text-white">Horarios</h4>
+          <h4 className="font-semibold text-dorado">Horarios</h4>
           <ul className="mt-2 space-y-1 text-sm">
             {INFO.horarios.map((h) => (
               <li key={h.dias}>
-                <span className="text-stone-400">{h.dias}:</span> {h.horas}
+                <span className="text-arena/70">{h.dias}:</span> {h.horas}
               </li>
             ))}
           </ul>
         </div>
 
         <div>
-          <h4 className="font-semibold text-white">Contacto</h4>
+          <h4 className="font-semibold text-dorado">Contacto</h4>
           <ul className="mt-2 space-y-1 text-sm">
             <li>{INFO.direccion}</li>
             <li>
@@ -43,7 +45,7 @@ export default function Footer() {
                 href={`https://wa.me/${INFO.whatsapp}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-white transition"
+                className="transition hover:text-dorado"
               >
                 WhatsApp
               </a>
@@ -53,7 +55,7 @@ export default function Footer() {
                 href={INFO.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-white transition"
+                className="transition hover:text-dorado"
               >
                 Instagram
               </a>
@@ -63,13 +65,13 @@ export default function Footer() {
                 href={INFO.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:text-white transition"
+                className="transition hover:text-dorado"
               >
                 Facebook
               </a>
             </li>
             <li>
-              <Link href="/reservas" className="hover:text-white transition">
+              <Link href="/reservas" className="transition hover:text-dorado">
                 Reservar una mesa
               </Link>
             </li>
@@ -77,7 +79,7 @@ export default function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-stone-800 py-4 text-center text-xs text-stone-500">
+      <div className="border-t border-arena/20 py-4 text-center text-xs text-arena/60">
         © {new Date().getFullYear()} La Miranda Picnic. Todos los derechos reservados.
       </div>
     </footer>
