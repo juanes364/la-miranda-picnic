@@ -1,0 +1,153 @@
+{
+  "categorias": [
+    {
+      "id": "pal-berriondo",
+      "nombre": "Pal Berriondo",
+      "subtitulo": "Platos fuertes",
+      "items": [
+        { "nombre": "Parrillada", "precio": 50000, "descripcion": "Cerdo, pollo, chorizo, papa a la francesa, arepa" },
+        { "nombre": "Pechuga a la Plancha", "precio": 37000, "descripcion": "Pollo, papa a la francesa, arepa, tomate" },
+        { "nombre": "Chuleta de Cerdo", "precio": 38000, "descripcion": "Cerdo apanado, papa a la francesa, arepa, tomate" },
+        { "nombre": "Churrasco", "precio": 55000, "descripcion": "Papa a la francesa, arepa, tomate" },
+        { "nombre": "Punta de Anca", "precio": 55000, "descripcion": "Papa a la francesa, arepa, tomate" },
+        { "nombre": "Nachos La Miranda", "precio": 36000, "descripcion": "Nachos, carne desmechada, queso, pico de gallo" },
+        { "nombre": "Combo Mexicano", "precio": 33000, "descripcion": "Dos burritos, carne desmechada, lechuga, queso nachos" },
+        { "nombre": "Picada para Dos", "precio": 70000, "descripcion": "Cerdo, pollo, chorizo, yucas, patacón, papitas, arepa, tomate" }
+      ]
+    },
+    {
+      "id": "pa-compartir",
+      "nombre": "Pa Compartir",
+      "subtitulo": "Para picar en mesa",
+      "items": [
+        { "nombre": "Empanadas x6", "precio": 20000 },
+        { "nombre": "Dedos de Queso x3", "precio": 15000 },
+        { "nombre": "Patacones con Carne", "precio": 25000, "descripcion": "Seis patacones, carne desmechada" },
+        { "nombre": "Quesadillas", "precio": 12000, "descripcion": "Tortilla, queso, jamón" },
+        { "nombre": "Chorizos x2", "precio": 20000, "descripcion": "Chorizo, arepa, tomate, limón" },
+        { "nombre": "Tapitas Napolitanas", "precio": 13000, "descripcion": "Seis tostaditas, tomate, aceituna, queso" },
+        { "nombre": "Champiñones Rellenos", "precio": 19000, "descripcion": "Cinco champiñones, pan tostado, queso" }
+      ]
+    },
+    {
+      "id": "pa-engordarme",
+      "nombre": "Pa Engordarme",
+      "subtitulo": "Comidas rápidas",
+      "items": [
+        { "nombre": "Salchipapa", "precio": 25000, "descripcion": "Papa a la francesa, salchicha, carne, queso" },
+        { "nombre": "Arepa con Pollo o Carne", "precio": 19000, "descripcion": "Arepa, ripio de papa, pollo/carne, maicitos, queso" },
+        { "nombre": "Arepa Mixta", "precio": 22000, "descripcion": "Arepa, ripio de papa, pollo, carne, maicitos, queso" },
+        { "nombre": "Hamburguesa", "precio": 30000, "descripcion": "Pan, lechuga, carne artesanal, cebolla, ripio, queso + papa tipo crisper" },
+        { "nombre": "Choripapas", "precio": 28000, "descripcion": "Papa a la francesa, chorizo santarosano, queso" },
+        { "nombre": "Desgranado", "precio": 32000, "descripcion": "Batavia, cerdo/pollo, ripio, queso, salsas" },
+        { "nombre": "Choriperro", "precio": 28000, "descripcion": "Chorizo, ripio, queso, salsas + porción de papas" },
+        { "nombre": "Nuggets de Pollo", "precio": 18000, "descripcion": "Papa a la francesa, nuggets" },
+        { "nombre": "Porción Papa y Yuca", "precio": 13000, "descripcion": "Papa a la francesa, yuca" },
+        { "nombre": "Perro", "precio": 27000, "descripcion": "Salchicha, queso, huevo de codorniz + porción de papas" }
+      ]
+    },
+    {
+      "id": "pal-calor",
+      "nombre": "Pal Calor",
+      "subtitulo": "Bebidas frías y granizados",
+      "items": [
+        { "nombre": "Batido de Café", "precio": 16000, "descripcion": "Helado de vainilla, café, chocolate" },
+        { "nombre": "Café Helado con Amaretto", "precio": 19000, "descripcion": "Helado de vainilla, café, chocolate, amaretto" },
+        { "nombre": "Café Frío", "precio": 12000 },
+        { "nombre": "Frapeado Frutales", "precio": 12000, "descripcion": "Granizado de frutos rojos o amarillos" },
+        { "nombre": "Frapuchino", "precio": 13000, "descripcion": "Granizado de café, leche condensada, chantilly" },
+        { "nombre": "Jugo Natural en Agua", "precio": 9500, "descripcion": "Mango, maracuyá, fresa, guanábana" },
+        { "nombre": "Jugo Natural en Leche", "precio": 11000, "descripcion": "Mango, maracuyá, fresa, guanábana" },
+        { "nombre": "Jarra La Miranda", "precio": 23000, "descripcion": "Tamarindo, cerveza, piña, limón" },
+        { "nombre": "Limonada Piña Colada", "precio": 14000 },
+        { "nombre": "Granizado de Vino", "precio": 19000 },
+        { "nombre": "Limonada Cerezada", "precio": 13000 },
+        { "nombre": "Limonada de Coco", "precio": 13000 },
+        { "nombre": "Limonada Brasileña", "precio": 13000 },
+        { "nombre": "Limonada Natural", "precio": 9000 },
+        { "nombre": "Milo", "precio": 14000, "descripcion": "Frío" },
+        { "nombre": "Malteadas", "precio": 16000, "descripcion": "Vainilla, oreo, brownie, frutos rojos o amarillos" },
+        { "nombre": "Malteada de Cerveza", "precio": 17000 },
+        { "nombre": "Soda Italiana", "precio": 13000, "descripcion": "Soda michelada, frutos rojos o amarillos" },
+        { "nombre": "Tamarindo Michelada", "precio": 9000 },
+        { "nombre": "Gaseosa", "precio": 5000 }
+      ]
+    },
+    {
+      "id": "pal-frio",
+      "nombre": "Pal Frío",
+      "subtitulo": "Cafés, chocolates y bebidas calientes",
+      "items": [
+        { "nombre": "Americano", "precio": 5000, "descripcion": "Café oscuro" },
+        { "nombre": "Aromática Frutos Rojos o Amarillos", "precio": 9000, "descripcion": "Bebida de panela con frutos en almíbar" },
+        { "nombre": "Agua de Panela con Queso", "precio": 12000 },
+        { "nombre": "Affogato", "precio": 13000, "descripcion": "Café oscuro con helado de vainilla" },
+        { "nombre": "Café de la Abuela", "precio": 6000, "descripcion": "Café en agua de panela" },
+        { "nombre": "Café Bombón", "precio": 12000, "descripcion": "Café oscuro, leche condensada, chantilly" },
+        { "nombre": "Café Irlandés", "precio": 14000, "descripcion": "Café oscuro, brandy/aguardiente, chantilly" },
+        { "nombre": "Migote de la Abuela", "precio": 22000, "descripcion": "Chocolate, pan, buñuelo, queso, palitroque" },
+        { "nombre": "Chocolate con Masmelos", "precio": 9000, "descripcion": "Chocolate, masmelos" },
+        { "nombre": "Canelazo", "precio": 9000, "descripcion": "Bebida de panela, maracuyá, limón, canela" },
+        { "nombre": "Capuchino", "precio": 10000, "descripcion": "Adición de licor $5.000" },
+        { "nombre": "Carajillo", "precio": 12000, "descripcion": "Café oscuro, brandy/aguardiente" },
+        { "nombre": "Chocomasmelo", "precio": 14000, "descripcion": "Chocolate, masmelos, chantilly" },
+        { "nombre": "Chocolate en Agua con Queso", "precio": 13000 },
+        { "nombre": "Chocolate en Leche con Queso", "precio": 14000 },
+        { "nombre": "Maicenita", "precio": 10000, "descripcion": "Natural, vainilla, arequipe, fresa, café, milo" },
+        { "nombre": "Milo", "precio": 9000, "descripcion": "Caliente" },
+        { "nombre": "Mocachino", "precio": 10000, "descripcion": "Adición de licor $5.000" },
+        { "nombre": "Caspiroleta", "precio": 21000, "descripcion": "Brandy/vino blanco" }
+      ]
+    },
+    {
+      "id": "pa-la-sed",
+      "nombre": "Pa la Sed",
+      "subtitulo": "Cervezas",
+      "items": [
+        { "nombre": "Tres Cordilleras", "precio": 12000 },
+        { "nombre": "Águila Light", "precio": 12000 },
+        { "nombre": "Coronita", "precio": 10000 },
+        { "nombre": "Club Colombia", "precio": 12000 },
+        { "nombre": "Heineken", "precio": 10000 },
+        { "nombre": "Poker", "precio": 12000 },
+        { "nombre": "Michelado", "precio": 3000, "descripcion": "Adición a la cerveza" },
+        { "nombre": "Mango o Piña", "precio": 4000, "descripcion": "Adición a la cerveza" }
+      ]
+    },
+    {
+      "id": "pa-beber",
+      "nombre": "Pa Beber",
+      "subtitulo": "Cocteles y vino",
+      "items": [
+        { "nombre": "Mojito", "precio": 23000 },
+        { "nombre": "Margarita", "precio": 25000 },
+        { "nombre": "Orgasmo", "precio": 24000 },
+        { "nombre": "Tequila Sunrise", "precio": 23000 },
+        { "nombre": "Piña Colada", "precio": 26000 },
+        { "nombre": "Copa de Vino", "precio": 12000 }
+      ]
+    },
+    {
+      "id": "pa-emborracharse",
+      "nombre": "Pa Emborracharse",
+      "subtitulo": "Licores por botella",
+      "items": [
+        { "nombre": "Aguardiente Amarillo 750 ml", "precio": 100000 },
+        { "nombre": "Aguardiente Antioqueño 375 ml", "precio": 50000 },
+        { "nombre": "Ron Viejo de Caldas 750 ml", "precio": 100000 },
+        { "nombre": "Ron Viejo de Caldas 375 ml", "precio": 50000 },
+        { "nombre": "Vino 750 ml", "precio": 48000 }
+      ]
+    },
+    {
+      "id": "pa-tardear",
+      "nombre": "Pa Tardear",
+      "subtitulo": "Postres",
+      "items": [
+        { "nombre": "Brownie con Helado", "precio": 12000 },
+        { "nombre": "Copa de Helado", "precio": 12000 },
+        { "nombre": "Porción de Torta", "precio": 10000 }
+      ]
+    }
+  ]
+}
