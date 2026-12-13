@@ -10,6 +10,8 @@ import {
   formatoPrecio,
   formatoFecha,
   formatoHora,
+  esDiaDescanso,
+  MENSAJE_DIA_DESCANSO,
 } from "@/lib/reservas"
 import { WHATSAPP } from "@/lib/info"
 
@@ -26,6 +28,7 @@ export default function ReservaForm() {
   const [estado, setEstado] = useState<Estado>("editando")
   const [error, setError] = useState("")
   const [mensajeWhatsApp, setMensajeWhatsApp] = useState("")
+  const [avisoFecha, setAvisoFecha] = useState("")
 
   const tipo = TIPOS_RESERVA.find((t) => t.id === tipoId)!
   const hoy = new Date().toLocaleDateString("en-CA")
@@ -232,8 +235,18 @@ export default function ReservaForm() {
               required
               min={hoy}
               suppressHydrationWarning
+              onChange={(e) => {
+                const cerrado = esDiaDescanso(e.target.value)
+                e.target.setCustomValidity(cerrado ? MENSAJE_DIA_DESCANSO : "")
+                setAvisoFecha(cerrado ? MENSAJE_DIA_DESCANSO : "")
+              }}
               className={campo}
             />
+            {avisoFecha && (
+              <p role="alert" className="mt-1 text-xs font-medium text-rojo">
+                {avisoFecha}
+              </p>
+            )}
           </div>
           <div>
             <label htmlFor="hora" className="mb-1 block text-sm font-medium">

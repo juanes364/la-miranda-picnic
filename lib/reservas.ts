@@ -11,7 +11,15 @@ export type TipoReserva = {
 export const HORA_MIN = "15:00"
 export const HORA_MAX = "21:30"
 export const MAX_PERSONAS = 30
+// Día en que el restaurante descansa (0 = domingo, 1 = lunes, 2 = martes...)
+export const DIA_DESCANSO = 2
+export const MENSAJE_DIA_DESCANSO =
+  "Los martes el restaurante descansa. Elige otro día."
 
+export const esDiaDescanso = (fecha: string) => {
+  const [a, m, d] = fecha.split("-").map(Number)
+  return new Date(Date.UTC(a, m - 1, d)).getUTCDay() === DIA_DESCANSO
+}
 export const TIPOS_RESERVA: TipoReserva[] = [
   {
     id: "puedo-ser-tu-novio",

@@ -5,6 +5,8 @@ import {
   HORA_MIN,
   HORA_MAX,
   MAX_PERSONAS,
+  esDiaDescanso,
+  MENSAJE_DIA_DESCANSO,
 } from "@/lib/reservas"
 
 const error = (mensaje: string, status = 400) =>
@@ -40,6 +42,7 @@ export async function POST(req: Request) {
     timeZone: "America/Bogota",
   })
   if (fecha < hoy) return error("La fecha no puede ser anterior a hoy.")
+      if (esDiaDescanso(fecha)) return error(MENSAJE_DIA_DESCANSO)
 
   if (!/^\d{2}:\d{2}$/.test(hora) || hora < HORA_MIN || hora > HORA_MAX)
     return error("Elige una hora dentro de nuestro horario de reservas.")
