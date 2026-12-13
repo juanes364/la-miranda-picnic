@@ -7,6 +7,7 @@ const links = [
   { href: "/", label: "Inicio" },
   { href: "/menu", label: "Menú" },
   { href: "/eventos", label: "Eventos" },
+  { href: "/#ubicacion", label: "Ubicación" },
 ]
 
 export default function Navbar() {

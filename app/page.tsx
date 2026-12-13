@@ -1,5 +1,6 @@
 import Link from "next/link"
 import Image from "next/image"
+import Ubicacion from "@/components/Ubicacion"
 
 // Cuando tengas las fotos, ponlas en public/images/mirador/
 // y agrega aquí sus rutas, por ejemplo: "/images/mirador/mirador-1.jpg"
@@ -126,7 +127,9 @@ export default function Home() {
                 ))}
           </div>
         </div>
-      </section>
+            </section>
+
+      <Ubicacion />
     </>
   )
 }

@@ -1,16 +1,11 @@
 import Link from "next/link"
-
-const INFO = {
-  whatsapp: "573218738923",
-  instagram: "https://www.instagram.com/lamiranda.picnic",
-  facebook: "https://www.facebook.com/share/1ABWyfrJZx/",
-  direccion: "Km 8, sector Boquerón, Santa Rosa de Cabal - Dosquebradas",
-  horarios: [
-    { dias: "Lunes, miércoles, jueves y viernes", horas: "4:00 p. m. - 9:30 p. m." },
-    { dias: "Sábados", horas: "4:00 p. m. - 10:30 p. m." },
-    { dias: "Domingos", horas: "3:00 p. m. - 9:30 p. m." },
-  ],
-}
+import {
+  WHATSAPP,
+  INSTAGRAM,
+  FACEBOOK,
+  DIRECCION,
+  HORARIOS,
+} from "@/lib/info"
 
 export default function Footer() {
   return (
@@ -28,7 +23,7 @@ export default function Footer() {
         <div>
           <h4 className="font-semibold text-dorado">Horarios</h4>
           <ul className="mt-2 space-y-1 text-sm">
-            {INFO.horarios.map((h) => (
+            {HORARIOS.map((h) => (
               <li key={h.dias}>
                 <span className="text-arena/70">{h.dias}:</span> {h.horas}
               </li>
@@ -39,10 +34,10 @@ export default function Footer() {
         <div>
           <h4 className="font-semibold text-dorado">Contacto</h4>
           <ul className="mt-2 space-y-1 text-sm">
-            <li>{INFO.direccion}</li>
+            <li>{DIRECCION}</li>
             <li>
               <a
-                href={`https://wa.me/${INFO.whatsapp}`}
+                href={`https://wa.me/${WHATSAPP}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="transition hover:text-dorado"
@@ -52,7 +47,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href={INFO.instagram}
+                href={INSTAGRAM}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="transition hover:text-dorado"
@@ -62,7 +57,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href={INFO.facebook}
+                href={FACEBOOK}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="transition hover:text-dorado"
