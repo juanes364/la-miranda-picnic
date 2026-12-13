@@ -1,0 +1,1 @@
+export const WHATSAPP = "573218738923"

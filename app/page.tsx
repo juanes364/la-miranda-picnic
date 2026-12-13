@@ -41,7 +41,7 @@ export default function Home() {
 
         <div className="mx-auto max-w-6xl px-4 py-24 text-center md:py-40">
           <p className="text-sm uppercase tracking-[0.3em] text-dorado">
-            Santa Rosa de Cabal
+            Dosquebradas 
           </p>
           <h1 className="mt-4 font-display text-5xl font-bold drop-shadow-lg md:text-7xl">
             La Miranda Picnic
