@@ -3,7 +3,7 @@ import ReservaForm from "@/components/ReservaForm"
 export const metadata = {
   title: "Reservas | La Miranda Picnic",
   description:
-    "Reserva una experiencia especial en el mirador de La Miranda Picnic: Puedo ser tu novio, reserva sencilla y reserva de grado.",
+    "Reserva una experiencia especial en el mirador de La Miranda Picnic: Puedo ser tu novio y reserva sencilla.",
 }
 
 export default function ReservasPage() {

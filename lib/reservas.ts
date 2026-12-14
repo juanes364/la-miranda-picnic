@@ -5,12 +5,13 @@ export type TipoReserva = {
   descripcion: string
   incluye: string[]
   opciones?: { etiqueta: string; valores: string[] }
-  foto?: string // ej: "/images/reservas/novio.jpg" (vacío = fondo de color)
+  foto?: string // ej: "/images/reservas/novio.jpeg" (vacío = fondo de color)
 }
 
 export const HORA_MIN = "15:00"
 export const HORA_MAX = "21:30"
 export const MAX_PERSONAS = 30
+
 // Día en que el restaurante descansa (0 = domingo, 1 = lunes, 2 = martes...)
 export const DIA_DESCANSO = 2
 export const MENSAJE_DIA_DESCANSO =
@@ -20,6 +21,7 @@ export const esDiaDescanso = (fecha: string) => {
   const [a, m, d] = fecha.split("-").map(Number)
   return new Date(Date.UTC(a, m - 1, d)).getUTCDay() === DIA_DESCANSO
 }
+
 export const TIPOS_RESERVA: TipoReserva[] = [
   {
     id: "puedo-ser-tu-novio",
@@ -41,33 +43,20 @@ export const TIPOS_RESERVA: TipoReserva[] = [
     id: "sencilla",
     nombre: "Reserva sencilla",
     precio: 75000,
-    descripcion: "Una decoración romántica y especial para cualquier celebración.",
+    descripcion:
+      "Una decoración especial para cumpleaños, graduaciones o cualquier celebración.",
     incluye: [
       "Globos",
       "Candelabros eléctricos",
       "Velones eléctricos",
       "Pétalos",
       "Arreglo de corazón inflable",
-      "Letrero inflable a elección: «Te amo» o «Feliz cumpleaños»",
+      "Letrero a elección: «Te amo», «Feliz cumpleaños» o «Mi graduación»",
     ],
     opciones: {
-      etiqueta: "Letrero inflable",
-      valores: ["Te amo", "Feliz cumpleaños"],
+      etiqueta: "Letrero",
+      valores: ["Te amo", "Feliz cumpleaños", "Mi graduación"],
     },
-    foto: "",
-  },
-  {
-    id: "grado",
-    nombre: "Reserva de grado",
-    precio: 70000,
-    descripcion: "Celebra tu graduación con una decoración pensada para ti.",
-    incluye: [
-      "Globos",
-      "Letrero «Mi graduación»",
-      "Candelabros eléctricos",
-      "Velones eléctricos",
-      "Arreglo de corazón inflable",
-    ],
     foto: "",
   },
 ]

@@ -127,7 +127,7 @@ export default function ReservaForm() {
         <legend className="font-display text-2xl font-bold text-rojo">
           1. Elige tu reserva
         </legend>
-        <div className="mt-6 grid gap-6 md:grid-cols-3">
+          <div className="mx-auto mt-6 grid max-w-4xl gap-6 md:grid-cols-2">
           {TIPOS_RESERVA.map((t) => {
             const seleccionado = t.id === tipoId
             return (
