@@ -37,7 +37,7 @@ export const TIPOS_RESERVA: TipoReserva[] = [
       "Letrero «Te amo» inflable",
       "Arreglo de corazón inflable",
     ],
-    foto: "",
+    foto: "/images/reservas/novio.jpeg",
   },
   {
     id: "sencilla",
@@ -57,7 +57,7 @@ export const TIPOS_RESERVA: TipoReserva[] = [
       etiqueta: "Letrero",
       valores: ["Te amo", "Feliz cumpleaños", "Mi graduación"],
     },
-    foto: "",
+    foto: "/images/reservas/sencilla.jpeg",
   },
 ]
 

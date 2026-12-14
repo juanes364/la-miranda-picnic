@@ -147,7 +147,7 @@ export default function ReservaForm() {
                   onChange={() => elegirTipo(t.id)}
                   className="sr-only"
                 />
-                <div className="relative h-44 bg-linear-to-br from-crema to-dorado/40">
+                <div className="relative h-90 bg-linear-to-br from-crema to-dorado/40">
                   {t.foto && (
                     <Image
                       src={t.foto}
