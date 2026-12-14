@@ -2,6 +2,8 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import Image from "next/image"
+import { LOGO } from "@/lib/info"
 
 const links = [
   { href: "/", label: "Inicio" },
@@ -15,9 +17,19 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-dorado/40 bg-crema/95 backdrop-blur">
-      <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
-        <Link href="/" className="font-display text-2xl font-bold text-rojo">
-          La Miranda <span className="text-dorado-oscuro">Picnic</span>
+       <nav className="mx-auto flex h-20 max-w-6xl items-center justify-between px-4">
+        <Link href="/" className="flex items-center gap-3">
+          <Image
+            src={LOGO}
+            alt="Logo de La Miranda Picnic"
+            width={128}
+            height={128}
+            priority
+            className="h-14 w-14 rounded-full object-cover shadow-md md:h-16 md:w-16"
+          />
+          <span className="font-display text-xl font-bold text-rojo sm:text-3xl">
+            La Miranda <span className="text-dorado-oscuro">Picnic</span>
+          </span>
         </Link>
 
         {/* Menú en pantallas grandes */}

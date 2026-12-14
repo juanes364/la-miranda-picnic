@@ -2,13 +2,16 @@ import Link from "next/link"
 import Image from "next/image"
 import Ubicacion from "@/components/Ubicacion"
 
-// Cuando tengas las fotos, ponlas en public/images/mirador/
-// y agrega aquí sus rutas, por ejemplo: "/images/mirador/mirador-1.jpg"
-const FOTOS: string[] = []
+const FOTOS: string[] = [
+  "/images/mirador/mirador-1.jpeg",
+  "/images/mirador/mirador-2.jpeg",
+  "/images/mirador/mirador-3.jpeg",
+  "/images/mirador/mirador-4.jpeg",
+  "/images/mirador/mirador-5.jpeg",
+  "/images/mirador/mirador-6.jpeg",
+]
 
-// Foto de fondo del hero, por ejemplo: "/images/mirador/hero.jpg"
-// Déjala vacía ("") para usar solo el fondo café.
-const HERO_FOTO = ""
+const HERO_FOTO = "/images/mirador/hero.jpeg"
 
 const HISTORIA = [
   "La Miranda Picnic nació de una herencia y de un sueño familiar. Después de abrir La Herencia Café Bar, descubrimos que la finca que nos dejó el abuelo Antonio Miranda guardaba un mirador desde donde se contempla toda la ciudad. Allí comenzó la idea de construir algo propio, y por eso este lugar lleva su apellido.",
@@ -99,7 +102,7 @@ export default function Home() {
         </blockquote>
       </section>
 
-      {/* Galería */}
+            {/* Galería */}
       <section className="bg-arena">
         <div className="mx-auto max-w-6xl px-4 py-16">
           <h2 className="text-center font-display text-3xl font-bold text-rojo">
@@ -109,13 +112,18 @@ export default function Home() {
           <div className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-3">
             {FOTOS.length > 0
               ? FOTOS.map((src) => (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img
+                  <div
                     key={src}
-                    src={src}
-                    alt="Vista del mirador de La Miranda Picnic"
-                    className="h-48 w-full rounded-xl object-cover shadow-sm md:h-64"
-                  />
+                    className="relative h-48 overflow-hidden rounded-xl shadow-sm md:h-64"
+                  >
+                    <Image
+                      src={src}
+                      alt="Vista del mirador de La Miranda Picnic"
+                      fill
+                      sizes="(min-width: 768px) 33vw, 50vw"
+                      className="object-cover"
+                    />
+                  </div>
                 ))
               : Array.from({ length: 6 }).map((_, i) => (
                   <div
@@ -127,7 +135,7 @@ export default function Home() {
                 ))}
           </div>
         </div>
-            </section>
+      </section>
 
       <Ubicacion />
     </>

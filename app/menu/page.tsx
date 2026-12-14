@@ -27,7 +27,7 @@ export default function MenuPage() {
       </section>
 
       {/* Barra de categorías (se desliza en celular) */}
-      <nav className="sticky top-16 z-40 border-b border-dorado/30 bg-crema/95 backdrop-blur">
+      <nav className="sticky top-20 z-40 border-b border-dorado/30 bg-crema/95 backdrop-blur">
         <ul className="mx-auto flex max-w-5xl gap-2 overflow-x-auto px-4 py-3">
           {categorias.map((c) => (
             <li key={c.id} className="shrink-0">
@@ -47,7 +47,7 @@ export default function MenuPage() {
           <section
             key={c.id}
             id={c.id}
-            className="scroll-mt-36 rounded-2xl border border-dorado/30 bg-white/60 p-6 shadow-sm"
+            className="scroll-mt-44 rounded-2xl border border-dorado/30 bg-white/60 p-6 shadow-sm"
           >
             <h2 className="font-display text-3xl font-bold text-rojo">
               {c.nombre}

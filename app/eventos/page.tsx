@@ -122,7 +122,7 @@ export default function EventosPage() {
       </section>
 
       {/* Bodas */}
-      <section id="bodas" className="scroll-mt-20 bg-cafe text-crema">
+      <section id="bodas" className="scroll-mt-24 bg-cafe text-crema">
         <div className="mx-auto max-w-5xl px-4 py-16">
           <p className="text-center text-sm uppercase tracking-[0.3em] text-dorado">
             Alquiler del espacio

@@ -2,7 +2,7 @@ import { DIRECCION, HORARIOS, MAPA_EMBED, MAPA_LINK } from "@/lib/info"
 
 export default function Ubicacion() {
   return (
-    <section id="ubicacion" className="mx-auto max-w-6xl scroll-mt-20 px-4 py-16">
+    <section id="ubicacion" className="mx-auto max-w-6xl scroll-mt-24 px-4 py-16">
       <h2 className="text-center font-display text-3xl font-bold text-rojo">
         Cómo llegar
       </h2>

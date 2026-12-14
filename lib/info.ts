@@ -15,3 +15,4 @@ export const HORARIOS = [
 export const MAPA_EMBED =
   "https://www.google.com/maps?q=4.8612638,-75.6439333&output=embed"
 export const MAPA_LINK = "https://maps.app.goo.gl/DvqHcoX3XnVzgidk9"
+export const LOGO = "/images/logo.png"
